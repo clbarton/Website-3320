@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Charissa Barton Choreography",
+    "tagline": "Emmy-Nominated Choreographer & Creative Director",
+    "description": "Charissa Barton is a renowned choreographer and director, best known for creating the viral opening title sequence of HBO's Peacemaker. Based in Los Angeles, she specializes in choreography for film/TV, theater, dance direction, and creative producing.",
+    "ogImage": "/hero-portrait-QIGzX.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "contact@charissabarton.com",
+      "company": "Charissa Barton Choreography",
+      "address": "Los Angeles, CA"
     },
     "legal": {
       "privacyPolicy": "/privacy",
